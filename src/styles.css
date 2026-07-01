@@ -1,0 +1,35 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #f8fafc; color: #0f172a; }
+.layout { display: grid; grid-template-columns: 220px 1fr; min-height: 100vh; }
+.sidebar { background: #1e293b; color: #e2e8f0; padding: 24px 16px; }
+.sidebar h1 { font-size: 1rem; margin-bottom: 24px; }
+.sidebar nav { display: flex; flex-direction: column; gap: 4px; }
+.sidebar button { text-align: left; padding: 10px 12px; border: none; background: transparent; color: #94a3b8; border-radius: 6px; cursor: pointer; }
+.sidebar button.active { background: #334155; color: #fff; }
+.content { padding: 32px 40px; }
+h2 { font-size: 1.25rem; margin-bottom: 8px; }
+.lead { color: #64748b; font-size: 0.9rem; margin-bottom: 24px; }
+.table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.table th, .table td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #e2e8f0; font-size: 14px; }
+.table th { background: #f1f5f9; font-weight: 600; }
+.warn { color: #dc2626; font-weight: 600; }
+.btn { padding: 8px 16px; border: 1px solid #cbd5e1; background: #fff; border-radius: 6px; cursor: pointer; font-size: 14px; }
+.btn--primary { background: #3b82f6; color: #fff; border-color: #3b82f6; }
+.btn--sm { padding: 4px 10px; font-size: 12px; }
+.form { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; }
+.form label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #64748b; }
+.form input, .form select { padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 6px; min-width: 200px; }
+.switch { position: relative; display: inline-block; width: 40px; height: 22px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.switch span { position: absolute; inset: 0; background: #cbd5e1; border-radius: 22px; cursor: pointer; transition: .2s; }
+.switch span::before { content: ''; position: absolute; width: 16px; height: 16px; left: 3px; top: 3px; background: #fff; border-radius: 50%; transition: .2s; }
+.switch input:checked + span { background: #3b82f6; }
+.switch input:checked + span::before { transform: translateX(18px); }
+.badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; text-transform: uppercase; }
+.badge.active { background: #dcfce7; color: #166534; }
+.badge.canceled { background: #fee2e2; color: #991b1b; }
+.status { margin-top: 16px; font-size: 13px; color: #16a34a; }
+dialog { border: none; border-radius: 12px; padding: 24px; box-shadow: 0 20px 50px rgba(0,0,0,.2); min-width: 320px; }
+dialog label { display: block; margin-bottom: 12px; font-size: 13px; }
+dialog input { width: 100%; margin-top: 4px; padding: 8px; border: 1px solid #cbd5e1; border-radius: 6px; }
+.dialog-actions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 16px; }
